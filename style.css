@@ -1,0 +1,142 @@
+/* ===== Reset & Base ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #dceeff, #f7faff);
+  color: #333;
+  line-height: 1.6;
+  padding: 40px 0;
+}
+
+/* ===== Shared Panel Layout ===== */
+.panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  width: 90%;
+  max-width: 480px;
+  margin: 30px auto;
+  padding: 30px 25px;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0, 123, 255, 0.15);
+  border: 1px solid rgba(0, 123, 255, 0.1);
+  transition: all 0.3s ease;
+}
+.panel:hover {
+  transform: translateY(-5px);
+}
+
+/* ===== Headings ===== */
+h1, h2, h3 {
+  color: #004aad;
+  margin-bottom: 20px;
+  text-align: center;
+}
+h1 {
+  font-size: 28px;
+  font-weight: bold;
+}
+h3 {
+  font-size: 18px;
+  color: #007bff;
+}
+
+/* ===== Input Fields ===== */
+input[type="text"],
+input[type="email"],
+input[type="datetime-local"],
+select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 18px;
+  border-radius: 12px;
+  border: 1px solid #d1e3f8;
+  font-size: 15px;
+  background: #f9fcff;
+  transition: all 0.3s ease;
+}
+input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 4px rgba(0, 123, 255, 0.15);
+  outline: none;
+}
+
+/* ===== Buttons ===== */
+button {
+  width: 100%;
+  padding: 12px 0;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  color: white;
+  font-weight: bold;
+  font-size: 15px;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+button:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 5px 15px rgba(0, 91, 179, 0.3);
+}
+
+/* ===== Output Boxes ===== */
+#searchResults,
+#teacherList,
+#appointmentList,
+.teacher-result {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 12px;
+  background: #f1f8ff;
+  border-left: 4px solid #007bff;
+}
+.teacher-result h4 {
+  color: #003f88;
+  font-size: 16px;
+}
+.teacher-result p {
+  margin: 3px 0;
+  font-size: 14px;
+  color: #444;
+}
+
+/* ===== Role Page Selection ===== */
+.role-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(120deg, #cfe8ff, #eaf4ff);
+}
+.role-box {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 40px 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 123, 255, 0.15);
+  text-align: center;
+  width: 300px;
+  backdrop-filter: blur(10px);
+}
+.role-box h1 {
+  font-size: 22px;
+  margin-bottom: 24px;
+  color: #004aad;
+}
+.role-box a {
+  display: block;
+  margin: 10px 0;
+  padding: 12px;
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  color: white;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+.role-box a:hover {
+  background: linear-gradient(135deg, #0056b3, #003f88);
+  transform: translateY(-2px);
+}

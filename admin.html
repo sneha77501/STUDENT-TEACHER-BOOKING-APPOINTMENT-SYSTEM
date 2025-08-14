@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Admin Panel Container -->
+  <div class="panel admin-panel">
+    <h1>Admin Dashboard</h1>
+    <p style="margin-bottom: 20px; color: #555;">Manage teachers and view records</p>
+
+    <!-- Add Teacher Section -->
+    <h3>Add Teacher</h3>
+    <input type="text" id="adminTeacherName" placeholder="Name" />
+    <input type="text" id="adminTeacherDept" placeholder="Department" />
+    <input type="text" id="adminTeacherSubject" placeholder="Subject" />
+    <input type="email" id="adminTeacherEmail" placeholder="Email" />
+    <button onclick="addTeacher()">Add Teacher</button>
+
+    <!-- Teacher List -->
+    <h3>All Teachers</h3>
+    <div id="teacherList"></div>
+  </div>
+
+  <script type="module" src="admin.js"></script>
+</body>
+</html>

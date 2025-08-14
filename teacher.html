@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teacher Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Teacher Panel Container -->
+  <div class="panel teacher-panel">
+    <h1>Welcome, Teacher</h1>
+    <p style="margin-bottom: 20px; color: #555;">Manage and view your appointments</p>
+
+    <!-- Teacher Login -->
+    <h3>Login</h3>
+    <input type="email" id="teacherLoginEmail" placeholder="Enter your email" />
+    <button onclick="loginTeacher()">Login</button>
+
+    <!-- View Appointments -->
+    <h3>Your Appointments</h3>
+    <button onclick="viewAppointments()">View Appointments</button>
+
+    <!-- Appointment List Display -->
+    <div id="appointmentList">
+      <p style="color:#777; font-size:14px;">No appointments loaded yet.</p>
+    </div>
+  </div>
+
+  <script type="module" src="teacher.js"></script>
+</body>
+</html>
